@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Solaria — Kuis Tata Surya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<canvas id="c"></canvas>
+
+<div class="shell">
+  <nav>
+    <div class="logo">
+      <div class="logo-mark">🪐</div>
+      <div>
+        <div class="logo-name">SOLARIA</div>
+        <div class="logo-sub">KUIS TATA SURYA</div>
+      </div>
+    </div>
+    <div class="skor" id="skor">SKOR: 0</div>
+  </nav>
+
+  <div class="kartu">
+    <div class="bar-wrap">
+      <div class="bar-track">
+        <div class="bar-fill" id="bar" style="width:0%"></div>
+      </div>
+      <div class="bar-step" id="langkah">1 / 10</div>
+    </div>
+
+    <div id="area-soal">
+      <div class="no-soal" id="no-soal">Pertanyaan 1</div>
+      <div class="teks-soal" id="teks-soal"></div>
+      <div class="grid-pilihan" id="grid-pilihan"></div>
+      <div class="feedback" id="feedback">
+        <div class="fb-ikon" id="fb-ikon"></div>
+        <div>
+          <div class="fb-judul" id="fb-judul"></div>
+          <div class="fb-alasan" id="fb-alasan"></div>
+        </div>
+      </div>
+      <button class="tombol-lanjut" id="tombol-lanjut" onclick="lanjut()">LANJUT →</button>
+    </div>
+
+    <div class="layar-hasil" id="layar-hasil">
+      <div class="hasil-planet" id="hasil-planet">🌍</div>
+      <div class="hasil-judul">SELESAI!</div>
+      <div class="hasil-sub" id="hasil-sub"></div>
+      <div class="lingkaran-skor" id="lingkaran-skor">
+        <div class="dalam-lingkaran">
+          <div class="angka-skor" id="angka-skor">0</div>
+          <div class="dari-total" id="dari-total">dari 10</div>
+        </div>
+      </div>
+      <div class="peringkat" id="peringkat"></div>
+      <button class="tombol-ulang" onclick="ulang()">MULAI ULANG</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
